@@ -9,6 +9,11 @@ public class BankSolid {
         BerBunga[] berbunga = { ani, citra, dewi };
         BisaDitarik[] bisaDitarik = { ani, citra, budi };
 
+        // Uji ISP: BisaDitarik[] salah = { ani, dewi }; gagal dikompilasi dengan pesan:
+        //   error: incompatible types: Deposito cannot be converted to BisaDitarik
+        // Sebabnya Deposito tidak meng-implement BisaDitarik, jadi memang tidak boleh ada di array ini.
+        // Baris itu sudah dihapus supaya program bisa dikompilasi lagi.
+
         ProsesAkhirBulan proses = new ProsesAkhirBulan();
         LaporanBank laporan = new LaporanBank();
 
