@@ -14,7 +14,8 @@ public class BankSolid {
         // Sebabnya Deposito tidak meng-implement BisaDitarik, jadi memang tidak boleh ada di array ini.
         // Baris itu sudah dihapus supaya program bisa dikompilasi lagi.
 
-        ProsesAkhirBulan proses = new ProsesAkhirBulan();
+        Notifikasi notifikasi = new EmailNotifikasi();
+        ProsesAkhirBulan proses = new ProsesAkhirBulan(notifikasi);
         LaporanBank laporan = new LaporanBank();
 
         laporan.cetakDaftar("========== REKENING AWAL ==========", semua);
