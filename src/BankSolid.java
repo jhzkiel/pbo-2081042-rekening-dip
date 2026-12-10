@@ -14,7 +14,7 @@ public class BankSolid {
         // Sebabnya Deposito tidak meng-implement BisaDitarik, jadi memang tidak boleh ada di array ini.
         // Baris itu sudah dihapus supaya program bisa dikompilasi lagi.
 
-        Notifikasi notifikasi = new EmailNotifikasi();
+        Notifikasi notifikasi = new SmsNotifikasi();
         ProsesAkhirBulan proses = new ProsesAkhirBulan(notifikasi);
         LaporanBank laporan = new LaporanBank();
 
